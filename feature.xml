@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<feature
+      id="se.spacify.eclipse.feature.terminal.claude"
+      label="Claude CLI Terminal wrapper For Eclipse"
+      version="1.0.0.qualifier"
+      provider-name="se.spacify">
+
+   <description>
+      This features a plugin which wraps the Claude Code CLI into your Eclipse in a specialized Terminal tab. It requires Claude account/subscription and the Claude CLI globally installed, but does not need any Anthropic API key and can used on the standard plan, as it is just a plain terminal tab that runs claude command from the folder of the current project
+   </description>
+
+   <copyright>
+      Copyright (C) 2026 Alexander Forselius
+   </copyright>
+
+   <license url="">
+      Copyright 2026 Alexander Forselius
+
+Permission is hereby granted, free of charge, to any person obtaining a copy of this software and associated documentation files (the “Software”), to deal in the Software without restriction, including without limitation the rights to use, copy, modify, merge, publish, distribute, sublicense, and/or sell copies of the Software, and to permit persons to whom the Software is furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED “AS IS”, WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
+   </license>
+
+   <requires>
+      <import plugin="org.eclipse.terminal.connector.local"/>
+      <import plugin="org.eclipse.terminal.connector.process"/>
+      <import plugin="org.eclipse.terminal.connector.ssh"/>
+      <import plugin="org.eclipse.terminal.connector.telnet"/>
+      <import plugin="org.eclipse.terminal.control"/>
+      <import plugin="org.eclipse.terminal.view.core"/>
+      <import plugin="org.eclipse.terminal.view.ui"/>
+   </requires>
+
+   <plugin
+         id="se.spacify.eclipse.claude.terminal"
+         version="0.0.0"/>
+
+</feature>

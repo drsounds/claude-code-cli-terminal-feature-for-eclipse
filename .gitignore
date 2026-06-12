@@ -1,0 +1,23 @@
+# Eclipse PDE / build output
+bin/
+build/
+target/
+tmp/
+*.class
+
+# PDE generated artifacts
+*.jar
+!lib/**/*.jar
+feature.temp.folder/
+
+# Eclipse local metadata
+.metadata/
+local.properties
+.recommenders/
+
+# OS / editor cruft
+.DS_Store
+Thumbs.db
+*~
+*.swp
+*.bak
